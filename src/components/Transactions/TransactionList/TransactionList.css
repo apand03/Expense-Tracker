@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    padding-inline:2rem;
+}
+
+.transactions__main .transaction-form{
+    margin-block:1rem;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width:fit-content;
+    /* align-items: center; */
+    gap:1rem;
+    /* max-height: 40vh; */
+    /* overflow-y: scroll; */
+    padding: 1rem;
+
+}
+
+.expense{
+    border:1px solid #000;
+    padding:0.65rem;
+    position: relative;
+}
+.incomeValue{
+    position: absolute;
+    display: inline-block;
+    height:100%;
+    width: 0.35rem;
+    background-color: rgb(0, 128, 0);
+    top:0;
+    right:0;
+}
+
+
+.expenseValue{
+    position: absolute;
+    display: inline-block;
+    height:100%;
+    width: 0.35rem;
+    background-color: rgb(255,0,0);
+    top:0;
+    right:0;
+}
+
